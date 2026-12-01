@@ -21,7 +21,15 @@ The server's pinned container image is distributed through GitHub Container
 Registry; its installers and deployment templates live in
 [oswarm](https://github.com/emeraldcoastsystemsgroup/oswarm). The kernel's source
 is maintained separately. This repository holds release assets, not a kernel
-source checkout. Read the [binary licence](BINARY-LICENSE.md) for server terms.
+source checkout.
+
+**Licensing.** Server and Orbit releases offered under the
+[binary licence](BINARY-LICENSE.md) are free to download and run for personal, non-commercial use on machines you control; business use needs a commercial licence.
+The binary licence also restricts redistribution, resale, sublicensing, hosting for others,
+modification and reverse engineering. Previously published releases retain their original
+licences; check the licence supplied with your exact release. Orbit's Blender add-on keeps
+the licence named in its own manifest. The files in this repository use [Apache 2.0](LICENSE).
+Commercial terms: oss@oswarm.ai.
 
 ## Choose and verify a download
 
